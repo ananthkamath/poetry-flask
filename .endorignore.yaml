@@ -1,0 +1,12 @@
+version: 1.0.0
+ignore:
+  - id: endorignore-pr8-1
+    username: ananthkamath
+    update_time: 2026-12-01 06:24:57 UTC
+    finding_name: 'GHSA-57h3-9rgr-c24m: Out of bounds write in Pillow'
+    parent_name: pypi://poetry-flask
+    dependency_name: pypi://pillow@8.1.0
+    vuln_id: GHSA-57h3-9rgr-c24m
+    extra_key: GHSA-57h3-9rgr-c24m
+    reason: risk-accepted
+    comments: False Positive
